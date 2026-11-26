@@ -1,0 +1,28 @@
+*gitgraph.txt*  Git branch and merge viewer for Neovim 0.10+
+
+COMMANDS                                                *:GitGraph*
+
+:GitGraph [ref]    Open the Git graph in a new tab by default.
+                  With no ref, show all refs and HEAD.
+
+KEYS                                                    *gitgraph-keys*
+
+<CR>  Commit message, stats and patch in a split.
+b     Select a branch or tag (history only, no checkout).
+a     Show all refs.
+r     Refresh.
++     Increase the commit limit.
+y     Yank the full commit hash to the unnamed register.
+q     Close the graph or commit split.
+
+CONFIGURATION                                           *gitgraph-setup*
+>
+  require('gitgraph').setup({ max_count = 500, window = 'tab' })
+  require('gitgraph').open({ cwd = '/path/to/repo', ref = 'main' })
+<
+window accepts tab, split or vsplit. setup() is optional.
+Git must be installed. No additional plugins are required.
+The repository is detected from the current file, falling back to cwd.
+Remote refs reflect local Git data; fetch separately when needed.
+
+vim:tw=78:ts=8:ft=help:norl:

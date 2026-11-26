@@ -1,0 +1,4 @@
+:GitGraph	gitgraph.txt	/*:GitGraph*
+gitgraph-keys	gitgraph.txt	/*gitgraph-keys*
+gitgraph-setup	gitgraph.txt	/*gitgraph-setup*
+gitgraph.txt	gitgraph.txt	/*gitgraph.txt*
